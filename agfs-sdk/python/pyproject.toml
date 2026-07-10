@@ -12,7 +12,7 @@ authors = [
     { name = "agfs authors" }
 ]
 dependencies = [
-    "requests>=2.31.0",
+    "requests>=2.33.0",
 ]
 keywords = ["agfs", "filesystem", "sdk", "client"]
 classifiers = [
