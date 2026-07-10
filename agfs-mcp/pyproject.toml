@@ -15,7 +15,7 @@ dependencies = [
     "beautifulsoup4",
     "requests",
     "pyagfs>=1.4.0",
-    "mcp>=0.9.0",
+    "mcp>=1.23.0",
 ]
 
 [tool.uv.sources]
